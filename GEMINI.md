@@ -19,3 +19,7 @@
 - 言語: python
 - テスト: pytest
 - 品質: eslint + prettier
+- パッケージ管理: uv
+
+## パッケージ追加
+- `uv add <package-name>` を使用する
