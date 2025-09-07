@@ -23,3 +23,6 @@
 
 ## パッケージ追加
 - `uv add <package-name>` を使用する
+
+## その他
+- `.gitignore` は編集しないこと
