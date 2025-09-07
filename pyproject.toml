@@ -1,0 +1,8 @@
+[project]
+name = "rvrs"
+version = "0.1.0"
+description = "An Othello AI project."
+dependencies = [
+    "numpy>=2.3.2",
+    "pytest>=8.4.2",
+]
